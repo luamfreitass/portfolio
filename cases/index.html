@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cases | Luam Freitas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,700,0,0" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/sections.css">
+  <link rel="stylesheet" href="../css/cases-page.css">
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <!-- Brand Logo (Left) -->
+      <a href="../index.html" class="brand-logo" aria-label="Luam Freitas - Home">
+        <span class="brand-bar" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name-top">Luam</span>
+          <span class="brand-name-bottom">Freitas</span>
+        </span>
+      </a>
+
+      <!-- Mobile Menu Toggle Button (< 1024px) -->
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="material-icons" aria-hidden="true">menu</span>
+      </button>
+
+      <!-- Navigation Links & Action CTAs -->
+      <div class="header-nav-wrapper" id="primary-navigation">
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="../index.html#about" class="nav-link">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">chevron_right</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.about">About</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="../index.html#experiences" class="nav-link">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">timeline</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.experiences">Experiences</span>
+              </a>
+            </li>
+            <li class="nav-item is-active">
+              <a href="./" class="nav-link is-active" aria-current="page">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">work</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.cases">Cases</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="../index.html#lab" class="nav-link">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">science</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.lab">Lab</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="../index.html#contact" class="nav-link">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">chat_bubble</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.contact">Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Action CTAs & Flag Language Switcher (Right) -->
+        <div class="header-actions">
+          <a
+            href="../assets/images/Luam_Freitas_Resume%20ENG.pdf"
+            download="Luam_Freitas_Resume_ENG.pdf"
+            class="btn btn-resume"
+            id="resume-download-btn"
+            data-base-path="../"
+          >
+            <span data-i18n="nav.resume">Resume</span><span class="btn-dot">.</span>
+          </a>
+
+          <!-- Custom Flag Language Switcher -->
+          <div class="lang-switcher" id="lang-switcher">
+            <button
+              type="button"
+              class="lang-switcher-toggle"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-label="Select language"
+            >
+              <span class="lang-flag-current lang-flag-current-en" aria-hidden="true">
+                <svg class="lang-flag-svg" width="24" height="16" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
+                  <clipPath id="uk-clip-cases"><rect width="60" height="30"/></clipPath>
+                  <g clip-path="url(#uk-clip-cases)">
+                    <rect width="60" height="30" fill="#012169"/>
+                    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#FFFFFF" stroke-width="6"/>
+                    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/>
+                    <path d="M30,0 V30 M0,15 H60" stroke="#FFFFFF" stroke-width="10"/>
+                    <path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/>
+                  </g>
+                </svg>
+              </span>
+              <span class="lang-flag-current lang-flag-current-pt" aria-hidden="true" hidden>
+                <svg class="lang-flag-svg" width="24" height="16" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="60" height="40" fill="#009B3A"/>
+                  <polygon points="30,4 55,20 30,36 5,20" fill="#FEDF00"/>
+                  <circle cx="30" cy="20" r="10.5" fill="#002776"/>
+                  <path d="M20,22 Q30,15 40,21" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+                </svg>
+              </span>
+              <span class="material-icons lang-chevron" aria-hidden="true">expand_more</span>
+            </button>
+
+            <ul class="lang-switcher-menu" role="listbox" aria-label="Language options" hidden>
+              <li
+                role="option"
+                tabindex="0"
+                aria-selected="true"
+                class="lang-option is-selected"
+                data-lang="en"
+              >
+                <svg class="lang-flag-svg" width="24" height="16" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="60" height="30" fill="#012169"/>
+                  <path d="M0,0 L60,30 M60,0 L0,30" stroke="#FFFFFF" stroke-width="6"/>
+                  <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/>
+                  <path d="M30,0 V30 M0,15 H60" stroke="#FFFFFF" stroke-width="10"/>
+                  <path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/>
+                </svg>
+                <span>EN</span>
+              </li>
+              <li
+                role="option"
+                tabindex="0"
+                aria-selected="false"
+                class="lang-option"
+                data-lang="pt"
+              >
+                <svg class="lang-flag-svg" width="24" height="16" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="60" height="40" fill="#009B3A"/>
+                  <polygon points="30,4 55,20 30,36 5,20" fill="#FEDF00"/>
+                  <circle cx="30" cy="20" r="10.5" fill="#002776"/>
+                  <path d="M20,22 Q30,15 40,21" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+                </svg>
+                <span>PT</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Backdrop -->
+    <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+  </header>
+
+  <main id="main-content">
+    <section class="section section-cases-directory" aria-labelledby="cases-page-heading">
+      <div class="container cases-directory-container">
+        <!-- 2. Breadcrumb Navigation 
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+          <a href="../index.html" class="breadcrumb-back-btn" aria-label="Back to Home">
+            <span class="material-icons" aria-hidden="true">arrow_back</span>
+          </a>
+          <ol class="breadcrumb-list">
+            <li class="breadcrumb-item">
+              <a href="../index.html" class="breadcrumb-link">Home</a>
+            </li>
+            <li class="breadcrumb-sep" aria-hidden="true">
+              <span class="material-icons">chevron_right</span>
+            </li>
+            <li class="breadcrumb-item">
+              <span class="breadcrumb-current" aria-current="page">Cases</span>
+            </li>
+          </ol>
+        </nav> -->
+
+        <!-- Page Header -->
+        <div class="section-header cases-page-header">
+          <h1 id="cases-page-heading" class="section-title cases-page-title">
+            <span data-i18n="cases.title">Cases</span>
+            <span class="section-badge cases-page-badge" aria-hidden="true">
+              <span class="material-icons">work</span>
+            </span>
+          </h1>
+          <p class="section-subtitle" data-i18n="cases.pageSubtitle">
+            Selected case studies &amp; product solutions.
+          </p>
+        </div>
+
+        <!-- 3. Filter & Sort Toolbar (Interactive Controls) -->
+        <div class="cases-toolbar" role="region" aria-label="Filter and sort case studies">
+          <!-- Custom Sort Dropdown (Left) -->
+          <div class="cases-sort-dropdown" id="cases-sort-dropdown">
+            <button
+              type="button"
+              id="cases-sort-toggle"
+              class="sort-dropdown-toggle"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-controls="cases-sort-menu"
+            >
+              <span id="cases-sort-label" data-i18n="cases.sortNewest">Newest</span>
+              <span class="material-icons sort-chevron" aria-hidden="true">expand_more</span>
+            </button>
+
+            <ul
+              id="cases-sort-menu"
+              class="sort-dropdown-menu"
+              role="listbox"
+              aria-label="Sort order"
+              hidden
+            >
+              <li
+                role="option"
+                tabindex="0"
+                aria-selected="true"
+                class="sort-option is-selected"
+                data-sort="newest"
+                data-i18n="cases.sortNewest"
+              >
+                Newest
+              </li>
+              <li
+                role="option"
+                tabindex="0"
+                aria-selected="false"
+                class="sort-option"
+                data-sort="oldest"
+                data-i18n="cases.sortOldest"
+              >
+                Oldest
+              </li>
+            </ul>
+          </div>
+
+          <!-- Category Filter Chips (Right / Wrapping) -->
+          <div class="cases-filter-list" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true" data-i18n="cases.filterAll">All</button>
+            <button type="button" class="filter-chip" data-filter="ai" aria-pressed="false" data-i18n="cases.filterAi">AI</button>
+            <button type="button" class="filter-chip" data-filter="sales-crm" aria-pressed="false" data-i18n="cases.filterSales">Sales &amp; CRM</button>
+            <button type="button" class="filter-chip" data-filter="healthcare" aria-pressed="false" data-i18n="cases.filterHealthcare">Healthcare</button>
+            <button type="button" class="filter-chip" data-filter="logistics" aria-pressed="false" data-i18n="cases.filterLogistics">Logistics</button>
+            <button type="button" class="filter-chip" data-filter="zero-to-one" aria-pressed="false" data-i18n="cases.filterZeroToOne">0&rarr;1</button>
+            <button type="button" class="filter-chip" data-filter="redesign-legacy" aria-pressed="false" data-i18n="cases.filterRedesign">Redesign / Legacy</button>
+            <button type="button" class="filter-chip" data-filter="mobile" aria-pressed="false" data-i18n="cases.filterMobile">Mobile</button>
+            <button type="button" class="filter-chip" data-filter="research" aria-pressed="false" data-i18n="cases.filterResearch">Research</button>
+            <button type="button" class="filter-chip" data-filter="design-system" aria-pressed="false" data-i18n="cases.filterDesignSystem">Design System</button>
+          </div>
+        </div>
+
+        <!-- 4. Cases Grid (4 Columns Desktop -> 2 Columns Tablet -> 1 Column Mobile) -->
+        <div class="cases-directory-grid" id="cases-directory-grid">
+          <!-- Card 1: Mobly -->
+          <a
+            href="mobly-next-data-collector/"
+            class="directory-case-card"
+            data-tags="logistics,mobile,redesign-legacy,research"
+            data-date="2024-11"
+          >
+            <div class="directory-card-media">
+              <img
+                src="../assets/images/data collector mobly.png"
+                alt="Mobly Data Collector for the Logistics Team"
+                width="320"
+                height="340"
+                loading="lazy"
+              >
+            </div>
+            <div class="directory-card-body">
+              <h3 class="directory-card-title">Mobly</h3>
+              <p class="directory-card-desc" data-i18n="cases.moblyDesc">Data collector for the Logistics Team</p>
+            </div>
+          </a>
+
+          <!-- Card 2: Thesus Health -->
+          <a
+            href="thesus-health/"
+            class="directory-case-card"
+            data-tags="healthcare,zero-to-one,design-system,research"
+            data-date="2024-09"
+          >
+            <div class="directory-card-media">
+              <img
+                src="../assets/images/Thesus Health.png"
+                alt="Thesus Health Healthcare Management for Modern Nurses"
+                width="320"
+                height="340"
+                loading="lazy"
+              >
+            </div>
+            <div class="directory-card-body">
+              <h3 class="directory-card-title">Thesus Health</h3>
+              <p class="directory-card-desc" data-i18n="cases.thesusDesc">Two managing projects for health industry</p>
+            </div>
+          </a>
+
+          <!-- Card 3: Dooz AI -->
+          <a
+            href="dooz-ai/"
+            class="directory-case-card"
+            data-tags="ai,healthcare,mobile,zero-to-one"
+            data-date="2024-08"
+          >
+            <div class="directory-card-media">
+              <img
+                src="../assets/images/Dooz AI.png"
+                alt="Dooz AI Medication Managing App"
+                width="320"
+                height="340"
+                loading="lazy"
+              >
+            </div>
+            <div class="directory-card-body">
+              <h3 class="directory-card-title">Dooz AI</h3>
+              <p class="directory-card-desc" data-i18n="cases.doozDesc">Medication managing app</p>
+            </div>
+          </a>
+
+          <!-- Card 4: Thesus Health 
+          <a
+            href="thesus-health/"
+            class="directory-case-card"
+            data-tags="healthcare,sales-crm,design-system"
+            data-date="2024-06"
+          >
+            <div class="directory-card-media">
+              <img
+                src="../assets/images/Thesus Health.png"
+                alt="Thesus Health Healthcare Management for Modern Nurses"
+                width="320"
+                height="340"
+                loading="lazy"
+              >
+            </div>
+            <div class="directory-card-body">
+              <h3 class="directory-card-title">Thesus Health</h3>
+              <p class="directory-card-desc">Two managing projects for health industry</p>
+            </div>
+          </a>
+
+           Card 5: Mobly 
+          <a
+            href="mobly-next-data-collector/"
+            class="directory-case-card"
+            data-tags="logistics,mobile,redesign-legacy"
+            data-date="2024-04"
+          >
+            <div class="directory-card-media">
+              <img
+                src="../assets/images/data collector mobly.png"
+                alt="Mobly Data Collector for the Logistics Team"
+                width="320"
+                height="340"
+                loading="lazy"
+              >
+            </div>
+            <div class="directory-card-body">
+              <h3 class="directory-card-title">Mobly</h3>
+              <p class="directory-card-desc">Data collector for the Logistics Team</p>
+            </div>
+          </a>
+
+           Card 6: Dooz AI 
+          <a
+            href="dooz-ai/"
+            class="directory-case-card"
+            data-tags="ai,healthcare,mobile,research"
+            data-date="2024-02"
+          >
+            <div class="directory-card-media">
+              <img
+                src="../assets/images/Dooz AI.png"
+                alt="Dooz AI Medication Managing App"
+                width="320"
+                height="340"
+                loading="lazy"
+              >
+            </div>
+            <div class="directory-card-body">
+              <h3 class="directory-card-title">Dooz AI</h3>
+              <p class="directory-card-desc">Medication managing app</p>
+            </div>
+          </a>
+
+           Card 7: Thesus Health 
+          <a
+            href="thesus-health/"
+            class="directory-case-card"
+            data-tags="healthcare,sales-crm,redesign-legacy"
+            data-date="2023-11"
+          >
+            <div class="directory-card-media">
+              <img
+                src="../assets/images/Thesus Health.png"
+                alt="Thesus Health Healthcare Management for Modern Nurses"
+                width="320"
+                height="340"
+                loading="lazy"
+              >
+            </div>
+            <div class="directory-card-body">
+              <h3 class="directory-card-title">Thesus Health</h3>
+              <p class="directory-card-desc">Two managing projects for health industry</p>
+            </div>
+          </a>
+
+           Card 8: Dooz AI 
+          <a
+            href="dooz-ai/"
+            class="directory-case-card"
+            data-tags="ai,mobile,design-system,zero-to-one"
+            data-date="2023-08"
+          >
+            <div class="directory-card-media">
+              <img
+                src="../assets/images/Dooz AI.png"
+                alt="Dooz AI Medication Managing App"
+                width="320"
+                height="340"
+                loading="lazy"
+              >
+            </div>
+            <div class="directory-card-body">
+              <h3 class="directory-card-title">Dooz AI</h3>
+              <p class="directory-card-desc">Medication managing app</p>
+            </div>
+          </a> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact" aria-labelledby="contact-heading">
+    <div class="container footer-container">
+      <!-- Upper Contact Block (.contact-hero) -->
+      <div class="contact-hero">
+        <h2 id="contact-heading" class="contact-title">
+          <span data-i18n="footer.contact">Contact</span><span class="highlight-dot">.</span>
+        </h2>
+
+        <div class="contact-actions">
+          <button
+            type="button"
+            id="copy-email-btn"
+            class="btn-contact-primary"
+            data-email="contatodefreitas@gmail.com"
+          >
+            <span class="material-icons copy-icon" aria-hidden="true">content_copy</span>
+            <span>contatodefreitas@gmail.com</span> <span class="copy-status" data-i18n="footer.copy">[Copy]</span>
+          </button>
+
+          <a
+            href="https://wa.me/5548996825761"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-contact-outline"
+          >
+            WhatsApp
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/luam-freitas/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-contact-outline"
+          >
+            Linkedin
+          </a>
+        </div>
+      </div>
+
+      <!-- Lower Footer Bar (.footer-bottom) -->
+      <div class="footer-bottom">
+        <a href="../index.html" class="brand-logo footer-brand-logo" aria-label="Luam Freitas - Home">
+          <span class="brand-bar" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name-top">Luam</span>
+            <span class="brand-name-bottom">Freitas</span>
+          </span>
+        </a>
+
+        <p class="footer-credits" data-i18n="footer.credits">
+          Designed and Developed by Luam Freitas built with Antigravity
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/i18n.js" defer></script>
+  <script src="../js/main.js" defer></script>
+  <script src="../js/cases.js" defer></script>
+</body>
+</html>

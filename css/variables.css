@@ -1,0 +1,85 @@
+:root {
+  /* 2.1 Color Palette */
+  --color-brand-primary: #FF8A00;
+  --color-surface-light: #F7F3E6;
+  --color-bg-primary: #FFFCF5;
+  --color-bg-secondary: #F5F5F5;
+  --color-surface-warm: #F4EFE6;
+  --color-surface-showcase: #F8F1E3;
+  --color-bg-dark: #050505;
+  --color-border-light: #E5E5E5;
+  --color-border-control: #CFCFCF;
+  --color-border-warm: #E8E1D5;
+  --color-border-card: #E8E3D8;
+  --color-border-dark: rgba(255, 255, 255, 0.15);
+  --color-text-primary: #111111;
+  --color-text-secondary: #666666;
+  --color-text-inverse: #FFFFFF;
+  --color-text-brand: var(--color-brand-primary);
+  --color-bg-header: #FFFFFF;
+  --color-overlay-backdrop: rgba(5, 5, 5, 0.5);
+
+  /* Hero Mockup & Syntax Tokens */
+  --color-mockup-surface-dark: #1E1E1E;
+  --color-mockup-panel-light: #EBEBEB;
+  --color-mockup-wireframe: #DCDCDC;
+  --color-syntax-cyan: #29B6F6;
+  --color-accent-green: #2ECC71;
+  --color-accent-teal: #1D6F6A;
+  --color-accent-red: #FF3B5C;
+  --color-badge-css: #264DE4;
+  --color-badge-html: #E44D26;
+  --shadow-mockup-float: 0 8px 20px rgba(5, 5, 5, 0.16);
+
+  /* Thesus Health Semantic Palette Swatch Tokens */
+  --color-thesus-primary: #00568F;
+  --color-thesus-secondary: #8BC34A;
+  --color-thesus-tertiary: #73777F;
+  --color-thesus-surface: #FFFFFF;
+  --color-thesus-emergency: #EF4444;
+  --color-thesus-caution: #F59E0B;
+
+  /* 2.2 Typography & Scale */
+  --font-family-base: 'Hubot Sans', sans-serif;
+
+  --font-size-hero-display: clamp(3rem, 10vw, 9.5rem);
+  --font-size-h1: clamp(2.5rem, 6vw, 4rem);
+  --font-size-h2: clamp(2rem, 4.5vw, 3rem);
+  --font-size-h2-thin: 48px;
+  --font-size-h3: 2.5rem;
+  --font-size-h5: 1.5rem;
+  --font-size-nav: 1rem;
+  --font-size-btn: 1.5rem;
+  --font-size-body: 1rem;
+  --font-size-body-md: 1rem;
+
+  --font-weight-thin: 200;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+
+  --line-height-hero-display: 0.95;
+  --line-height-h1: 1.15;
+  --line-height-h2: 1.2;
+  --line-height-h3: 1.25;
+  --line-height-h5: 1.3;
+  --line-height-body: 1.5;
+
+  /* 2.3 Spacing & Container */
+  --container-max-width: 1440px;
+  --container-padding: clamp(1rem, 4vw, 2.5rem);
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-section: clamp(2.5rem, 8vw, 6rem);
+
+  /* 2.4 Borders & Elevation */
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-full: 9999px;
+  --shadow-card: none;
+  --shadow-hover: none;
+}

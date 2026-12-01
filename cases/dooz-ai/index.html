@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dooz AI — Case Study | Luam Freitas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,700,0,0" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../../css/reset.css">
+  <link rel="stylesheet" href="../../css/variables.css">
+  <link rel="stylesheet" href="../../css/global.css">
+  <link rel="stylesheet" href="../../css/sections.css">
+  <link rel="stylesheet" href="../../css/case-detail.css">
+</head>
+<body>
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <!-- Brand Logo (Left) -->
+      <a href="../../index.html" class="brand-logo" aria-label="Luam Freitas - Home">
+        <span class="brand-bar" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name-top">Luam</span>
+          <span class="brand-name-bottom">Freitas</span>
+        </span>
+      </a>
+
+      <!-- Mobile Menu Toggle Button (< 1024px) -->
+      <button
+        type="button"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="material-icons" aria-hidden="true">menu</span>
+      </button>
+
+      <!-- Navigation Links & Action CTAs -->
+      <div class="header-nav-wrapper" id="primary-navigation">
+        <nav class="site-nav" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="../../index.html#about" class="nav-link">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">chevron_right</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.about">About</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="../../index.html#experiences" class="nav-link">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">timeline</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.experiences">Experiences</span>
+              </a>
+            </li>
+            <li class="nav-item is-active">
+              <a href="../index.html" class="nav-link is-active" aria-current="page">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">work</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.cases">Cases</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="../../index.html#lab" class="nav-link">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">science</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.lab">Lab</span>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a href="../../index.html#contact" class="nav-link">
+                <span class="nav-icon" aria-hidden="true">
+                  <span class="material-icons">chat_bubble</span>
+                </span>
+                <span class="nav-label" data-i18n="nav.contact">Contact</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Action CTAs & Flag Language Switcher (Right) -->
+        <div class="header-actions">
+          <a
+            href="../../assets/images/Luam_Freitas_Resume%20ENG.pdf"
+            download="Luam_Freitas_Resume_ENG.pdf"
+            class="btn btn-resume"
+            id="resume-download-btn"
+            data-base-path="../../"
+          >
+            <span data-i18n="nav.resume">Resume</span><span class="btn-dot">.</span>
+          </a>
+
+          <!-- Custom Flag Language Switcher -->
+          <div class="lang-switcher" id="lang-switcher">
+            <button
+              type="button"
+              class="lang-switcher-toggle"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-label="Select language"
+            >
+              <span class="lang-flag-current lang-flag-current-en" aria-hidden="true">
+                <svg class="lang-flag-svg" width="24" height="16" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
+                  <clipPath id="uk-clip-dooz"><rect width="60" height="30"/></clipPath>
+                  <g clip-path="url(#uk-clip-dooz)">
+                    <rect width="60" height="30" fill="#012169"/>
+                    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#FFFFFF" stroke-width="6"/>
+                    <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/>
+                    <path d="M30,0 V30 M0,15 H60" stroke="#FFFFFF" stroke-width="10"/>
+                    <path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/>
+                  </g>
+                </svg>
+              </span>
+              <span class="lang-flag-current lang-flag-current-pt" aria-hidden="true" hidden>
+                <svg class="lang-flag-svg" width="24" height="16" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="60" height="40" fill="#009B3A"/>
+                  <polygon points="30,4 55,20 30,36 5,20" fill="#FEDF00"/>
+                  <circle cx="30" cy="20" r="10.5" fill="#002776"/>
+                  <path d="M20,22 Q30,15 40,21" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+                </svg>
+              </span>
+              <span class="material-icons lang-chevron" aria-hidden="true">expand_more</span>
+            </button>
+
+            <ul class="lang-switcher-menu" role="listbox" aria-label="Language options" hidden>
+              <li
+                role="option"
+                tabindex="0"
+                aria-selected="true"
+                class="lang-option is-selected"
+                data-lang="en"
+              >
+                <svg class="lang-flag-svg" width="24" height="16" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="60" height="30" fill="#012169"/>
+                  <path d="M0,0 L60,30 M60,0 L0,30" stroke="#FFFFFF" stroke-width="6"/>
+                  <path d="M0,0 L60,30 M60,0 L0,30" stroke="#C8102E" stroke-width="4"/>
+                  <path d="M30,0 V30 M0,15 H60" stroke="#FFFFFF" stroke-width="10"/>
+                  <path d="M30,0 V30 M0,15 H60" stroke="#C8102E" stroke-width="6"/>
+                </svg>
+                <span>EN</span>
+              </li>
+              <li
+                role="option"
+                tabindex="0"
+                aria-selected="false"
+                class="lang-option"
+                data-lang="pt"
+              >
+                <svg class="lang-flag-svg" width="24" height="16" viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="60" height="40" fill="#009B3A"/>
+                  <polygon points="30,4 55,20 30,36 5,20" fill="#FEDF00"/>
+                  <circle cx="30" cy="20" r="10.5" fill="#002776"/>
+                  <path d="M20,22 Q30,15 40,21" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+                </svg>
+                <span>PT</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Backdrop -->
+    <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+  </header>
+
+  <main id="main-content" class="case-study-main">
+    <!-- ======================================================================
+         1. Breadcrumb & Hero Section
+         ====================================================================== -->
+    <section class="case-hero-section" aria-labelledby="case-title">
+      <div class="container case-container">
+        <!-- Breadcrumb Navigation -->
+        <nav class="breadcrumb-nav" aria-label="Breadcrumb">
+          <a href="../index.html" class="breadcrumb-back-btn" aria-label="Back to Cases">
+            <span class="material-icons" aria-hidden="true">arrow_back</span>
+          </a>
+          <ol class="breadcrumb-list">
+            <li class="breadcrumb-item">
+              <a href="../../index.html" class="breadcrumb-link" data-i18n="breadcrumb.home">Home</a>
+            </li>
+            <li class="breadcrumb-sep" aria-hidden="true">
+              <span class="material-icons">chevron_right</span>
+            </li>
+            <li class="breadcrumb-item">
+              <a href="../index.html" class="breadcrumb-link" data-i18n="breadcrumb.cases">Cases</a>
+            </li>
+            <li class="breadcrumb-sep" aria-hidden="true">
+              <span class="material-icons">chevron_right</span>
+            </li>
+            <li class="breadcrumb-item">
+              <span class="breadcrumb-current" aria-current="page">Dooz AI</span>
+            </li>
+          </ol>
+        </nav>
+
+        <!-- Category Tags Row -->
+        <div class="case-tags-row" role="list" aria-label="Case study categories">
+          <span class="case-pill case-pill-brand" role="listitem">HEALTHCARE</span>
+          <span class="case-pill" role="listitem">SaaS Android Application</span>
+          <span class="case-pill" role="listitem">Product design</span>
+          <span class="case-pill" role="listitem">Flutter</span>
+          <span class="case-pill" role="listitem">Mobile</span>
+          <span class="case-pill" role="listitem">0&rarr;1</span>
+        </div>
+
+        <!-- Main Title & Subtitle -->
+        <div class="case-hero-heading">
+          <h1 id="case-title" class="case-main-title">DOOZ AI</h1>
+          <p class="case-main-subtitle">
+            Simplifying medication management for patients by condensing daily tracking, stock control, and treatment insights into one intuitive platform.
+          </p>
+        </div>
+
+        <!-- 6-Column Metadata Bar -->
+        <dl class="case-meta-bar">
+          <div class="case-meta-item">
+            <dt class="case-meta-label">COMPANY</dt>
+            <dd class="case-meta-value">Dooz AI (via Webera)</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt class="case-meta-label">ROLE</dt>
+            <dd class="case-meta-value">Senior Product Designer (End-to-End)</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt class="case-meta-label">PERIOD</dt>
+            <dd class="case-meta-value">6 Months</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt class="case-meta-label">TEAM</dt>
+            <dd class="case-meta-value">1 PD, 1 Devs, 1 SM</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt class="case-meta-label">PLATFORMS</dt>
+            <dd class="case-meta-value">Smartphone &amp; Tablet</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt class="case-meta-label">TOOLS</dt>
+            <dd class="case-meta-value">Figma, Figjam, Flutter</dd>
+          </div>
+        </dl>
+
+        <!-- Hero Showcase Banner -->
+        <figure class="case-hero-banner">
+          <img
+            src="../../assets/images/case%20dooz_1.png"
+            alt="Dooz AI mobile application interface showcase"
+            width="1360"
+            height="580"
+          >
+        </figure>
+
+        <!-- 30-Second Executive Summary Box -->
+        <div class="case-surface-box case-exec-summary">
+          <h2 class="case-box-heading">30-SECOND EXECUTIVE SUMMARY</h2>
+          <div class="case-exec-grid">
+            <div class="case-exec-col">
+              <h3 class="case-exec-label label-dark">THE PROBLEM</h3>
+              <p class="case-exec-text">
+                Seniors living independently often forget or confuse their medication schedules, threatening treatment adherence, while remote family caregivers lack visibility to monitor doses safely.
+              </p>
+            </div>
+            <div class="case-exec-col">
+              <h3 class="case-exec-label label-brand">WHAT I DID</h3>
+              <p class="case-exec-text">
+                Led end-to-end UX/UI design for a 0-to-1 mobile app and website, ran rapid usability tests with seniors (70+) using the FFF framework, built an accessible design system, and shipped the MVP and MMP with a 3-person squad.
+              </p>
+            </div>
+            <div class="case-exec-col">
+              <h3 class="case-exec-label label-teal">THE RESULT</h3>
+              <p class="case-exec-text">
+                Achieved <strong>90% retention</strong> across a 100-user pilot cohort, launching a functional MVP in <strong>3 months</strong> and delivering the MMP on time to secure buy-in for AI features.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. Context & My Role
+         ====================================================================== -->
+    <section class="case-section" aria-labelledby="context-heading">
+      <div class="container case-container">
+        <h2 id="context-heading" class="case-section-title">CONTEXT &amp; MY ROLE</h2>
+        <p class="case-lead-paragraph">
+          Dooz AI was born with the mission to make taking care of your health easier and safer. We understand how challenging it is to keep track of medication use correctly, which is why we created a complete system to manage, monitor, and learn about your treatment. From daily tracking to medication stock management, we are here to simplify and empower your journey.
+        </p>
+
+        <div class="case-surface-box">
+          <h3 class="case-box-heading">MY RESPONSIBILITIES</h3>
+          <div class="case-responsibilities-grid">
+            <div class="responsibility-item">
+              <span class="material-icons resp-marker resp-check" aria-hidden="true">check</span>
+              <p>
+                Conducted lean user research and rapid usability testing with a senior audience (70+) using the Friends, Family &amp; Fools (FFF) framework to validate hypotheses before coding
+              </p>
+            </div>
+            <div class="responsibility-item">
+              <span class="material-icons resp-marker resp-check" aria-hidden="true">check</span>
+              <p>
+                Defined features collaboratively, mapped user flows, built wireframes and interactive prototypes prioritizing accessibility for users with limited tech familiarity
+              </p>
+            </div>
+            <div class="responsibility-item">
+              <span class="material-icons resp-marker resp-check" aria-hidden="true">check</span>
+              <p>
+                Established the UI Design Foundation (Nunito typography, Material Design Iconography, high-contrast teal palette) and designed both the mobile app and institutional website
+              </p>
+            </div>
+            <div class="responsibility-item">
+              <span class="material-icons resp-marker resp-cross" aria-hidden="true">close</span>
+              <p>
+                <strong>[Not mine]</strong> Flutter mobile development, backend implementation, and hardware engineering for the upcoming Dooz Dispenser (handled by engineering)
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. Problem and Target Users
+         ====================================================================== -->
+    <section class="case-section" aria-labelledby="problem-heading">
+      <div class="container case-container">
+        <h2 id="problem-heading" class="case-section-title">PROBLEM AND TARGET USERS</h2>
+
+        <!-- The Core Box -->
+        <div class="case-surface-box case-core-box">
+          <h3 class="case-box-heading">THE CORE</h3>
+          <p class="case-core-text">
+            Managing daily prescriptions independently is risky for older adults with memory decline&mdash;leading to missed or confused doses&mdash;while family caregivers have no visibility to support adherence remotely.
+          </p>
+        </div>
+
+        <!-- User Personas Stack -->
+        <div class="case-personas-stack">
+          <!-- Persona 1: Elderly Patient -->
+          <article class="case-surface-box case-persona-card">
+            <div class="persona-quote-col">
+              <img
+                class="persona-avatar"
+                src="../../assets/images/dooz%20case%20old%20man.png"
+                alt="Senior patient persona portrait"
+                width="136"
+                height="96"
+                loading="lazy"
+              >
+              <blockquote class="persona-quote">
+                &ldquo;I often <strong>forget</strong> my meds. I just need something simple to help me <strong>stay on track</strong>.&rdquo;
+              </blockquote>
+            </div>
+            <div class="persona-info-col">
+              <h3 class="persona-col-title">Personal Information</h3>
+              <p class="persona-age">78 years old</p>
+              <span class="persona-sub-label">About</span>
+              <p class="persona-detail">Elderly man, widower, lives alone</p>
+            </div>
+            <div class="persona-info-col">
+              <h3 class="persona-col-title">Goals</h3>
+              <p class="persona-detail">Seeks independence but has memory issues</p>
+              <span class="persona-sub-label">Pain points:</span>
+              <p class="persona-detail">Forgets to take medications</p>
+            </div>
+          </article>
+
+          <!-- Persona 2: Family Caregiver -->
+          <article class="case-surface-box case-persona-card">
+            <div class="persona-quote-col">
+              <img
+                class="persona-avatar"
+                src="../../assets/images/dooz%20case%20young%20lady.png"
+                alt="Family caregiver persona portrait"
+                width="136"
+                height="96"
+                loading="lazy"
+              >
+              <blockquote class="persona-quote">
+                I worry about my dad&rsquo;s meds. I wish I could help him even when I&rsquo;m not around.
+              </blockquote>
+            </div>
+            <div class="persona-info-col">
+              <h3 class="persona-col-title">Personal Information</h3>
+              <p class="persona-age">34 years old</p>
+              <span class="persona-sub-label">About</span>
+              <p class="persona-detail">Mother of 2, works as an administrator</p>
+            </div>
+            <div class="persona-info-col">
+              <h3 class="persona-col-title">Goals</h3>
+              <p class="persona-detail">Concerned about her elderly father</p>
+              <span class="persona-sub-label">Pain points:</span>
+              <p class="persona-detail">Cannot monitor father&rsquo;s medication remotely</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4. Process & Constraints
+         ====================================================================== -->
+    <section class="case-section" aria-labelledby="process-heading">
+      <div class="container case-container">
+        <h2 id="process-heading" class="case-section-title">PROCESS &amp; CONSTRAINTS</h2>
+
+        <div class="case-process-grid">
+          <!-- Card 1: 0-to-1 -->
+          <article class="case-surface-box process-card">
+            <span class="process-phase-label">0-to-1</span>
+            <div class="process-card-inner">
+              <h3 class="process-card-title">Execution Constraints</h3>
+              <p class="process-card-desc">
+                Operating from scratch with zero existing user base, no legacy codebase, and zero budget for formal recruitment&mdash;requiring rapid usability validation with a 70+ senior audience before writing production code.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 2: Phase 1 -->
+          <article class="case-surface-box process-card">
+            <span class="process-phase-label">Phase 1</span>
+            <div class="process-card-inner">
+              <h3 class="process-card-title">Lean Discovery &amp; Feature Definition</h3>
+              <p class="process-card-desc">
+                Identified core medication adherence challenges and aligned feature priorities collaboratively with the 3-person squad to establish a lean MVP scope.
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 3: Phase 2 -->
+          <article class="case-surface-box process-card">
+            <span class="process-phase-label">Phase 2</span>
+            <div class="process-card-inner">
+              <h3 class="process-card-title">Accessible Design &amp; Prototyping</h3>
+              <p class="process-card-desc">
+                Created user flows, wireframes, and interactive prototypes tailored for low tech familiarity, establishing a scalable UI foundation built on Nunito typography, Material Design Iconography, and a high-contrast color palette
+              </p>
+            </div>
+          </article>
+
+          <!-- Card 4: Phase 3 -->
+          <article class="case-surface-box process-card">
+            <span class="process-phase-label">Phase 3</span>
+            <div class="process-card-inner">
+              <h3 class="process-card-title">Usability Validation &amp; Delivery</h3>
+              <p class="process-card-desc">
+                Ran rapid usability tests using the Friends, Family &amp; Fools strategy, shipped the functional MVP in 3 months (Nov 2024 &ndash; Jan 2025), and iterated into the MMP (Jan 2025 &ndash; May 2025) based on pilot feedback.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. Solution: MVP & MMP Features
+         ====================================================================== -->
+    <section class="case-section" aria-labelledby="solution-heading">
+      <div class="container case-container">
+        <h2 id="solution-heading" class="case-section-title">SOLUTION: MVP &amp; MMP FEATURES</h2>
+
+        <!-- 5A. MVP FEATURES (NOVEMBER 2024 - JANUARY 2025) -->
+        <div class="case-release-block">
+          <div class="case-release-header">
+            <h3 class="case-release-title">MVP FEATURES</h3>
+            <span class="case-release-period">(NOVEMBER 2024 &ndash; JANUARY 2025)</span>
+          </div>
+
+          <div class="case-showcase-stage">
+            <!-- MVP Row 1: Screens Left, Text Right -->
+            <div class="showcase-split">
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mvp%201.png" alt="Dooz AI empty state home screen" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mvp%202.png" alt="Dooz AI create new medication screen" width="320" height="620" loading="lazy">
+              </div>
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Helping users get started with clarity</h4>
+                <p class="showcase-feature-desc">
+                  When opening the app for the first time, users are welcomed with a clean and friendly interface. A well-designed empty state guides them to take the first action: adding a medication.
+                </p>
+              </div>
+            </div>
+
+            <!-- MVP Row 2: Text Left, Screens Right -->
+            <div class="showcase-split showcase-split-reverse">
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Simple, guided medication entry</h4>
+                <p class="showcase-feature-desc">
+                  We designed a straightforward flow for adding a new medication, with clear input fields and contextual guidance, ideal for users with limited tech familiarity.
+                </p>
+              </div>
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mvp%203.png" alt="Dooz AI scheduled medication entry screen" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mvp%204.png" alt="Dooz AI as-needed medication entry screen" width="320" height="620" loading="lazy">
+              </div>
+            </div>
+
+            <!-- MVP Row 3: Screens Left, Text Right -->
+            <div class="showcase-split">
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mvp%205.png" alt="Dooz AI daily schedule view" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mvp%206.png" alt="Dooz AI alarm details view" width="320" height="620" loading="lazy">
+              </div>
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Flexible scheduling for real-life routines</h4>
+                <p class="showcase-feature-desc">
+                  Users can choose between scheduled doses or take medications as needed. The interface adapts dynamically, making the setup process intuitive and personalized.
+                </p>
+              </div>
+            </div>
+
+            <!-- MVP Row 4: Text Left, Screens Right -->
+            <div class="showcase-split showcase-split-reverse">
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Timely notifications to support adherence</h4>
+                <p class="showcase-feature-desc">
+                  Custom alarms help users stay on track with their medications. The goal was to deliver timely reminders that are effective without being intrusive.
+                </p>
+              </div>
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mvp%207.png" alt="Dooz AI timely dose reminder modal" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mvp%208.png" alt="Dooz AI updated daily medication status" width="320" height="620" loading="lazy">
+              </div>
+            </div>
+
+            <!-- MVP Row 5: Screens Left, Text Right -->
+            <div class="showcase-split">
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mvp%209.png" alt="Dooz AI medications list overview" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mvp%2010.png" alt="Dooz AI detailed medication information" width="320" height="620" loading="lazy">
+              </div>
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Centralized medication management</h4>
+                <p class="showcase-feature-desc">
+                  A clear overview shows all added medications, allowing users to see what&rsquo;s due and access detailed information quickly and easily.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5B. MMP FEATURES (JANUARY 2025 - MAY 2025) -->
+        <div class="case-release-block">
+          <div class="case-release-header">
+            <h3 class="case-release-title">MMP FEATURES</h3>
+            <span class="case-release-period">(JANUARY 2025 &ndash; MAY 2025)</span>
+          </div>
+
+          <div class="case-showcase-stage">
+            <!-- MMP Block 1: 3 Screens Top, Copy Below -->
+            <div class="showcase-trio-block">
+              <div class="showcase-screens-trio">
+                <img src="../../assets/images/dooz%20case%20mmp%201.png" alt="Dooz AI home reminders with skip, take, and snooze" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%202.png" alt="Dooz AI skip reason selection drawer" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%203.png" alt="Dooz AI logged skip reason on home timeline" width="320" height="620" loading="lazy">
+              </div>
+              <div class="showcase-copy showcase-copy-wide">
+                <h4 class="showcase-feature-title">Smarter interaction with medication reminders</h4>
+                <p class="showcase-feature-desc">
+                  Users can now snooze, view details, or confirm medication intake directly from the home screen, making daily use faster and more intuitive.
+                </p>
+              </div>
+            </div>
+
+            <!-- MMP Block 2: Text Left, 2 Screens Right -->
+            <div class="showcase-split showcase-split-reverse">
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">A central hub for user preferences</h4>
+                <p class="showcase-feature-desc">
+                  The profile section includes personal data, language settings, and health preferences enabling a more tailored app experience.
+                </p>
+              </div>
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mmp%204.png" alt="Dooz AI lifestyle and habits preferences" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%205.png" alt="Dooz AI user profile and account settings" width="320" height="620" loading="lazy">
+              </div>
+            </div>
+
+            <!-- MMP Block 3: 2 Screens Left, Text Right -->
+            <div class="showcase-split">
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mmp%206.png" alt="Dooz AI relations empty state" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%207.png" alt="Dooz AI invite caregiver form" width="320" height="620" loading="lazy">
+              </div>
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Connected care between patients and caregivers</h4>
+                <p class="showcase-feature-desc">
+                  Users can invite a caregiver or care partner by email. Once accepted, caregivers can view medication data and help manage routines.
+                </p>
+              </div>
+            </div>
+
+            <!-- MMP Block 4: 3 Screens Top, Copy Below -->
+            <div class="showcase-trio-block">
+              <div class="showcase-screens-trio">
+                <img src="../../assets/images/dooz%20case%20mmp%208.png" alt="Dooz AI medication intake history log" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%209.png" alt="Dooz AI history filters panel" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%2010.png" alt="Dooz AI filtered medication history results" width="320" height="620" loading="lazy">
+              </div>
+              <div class="showcase-copy showcase-copy-wide">
+                <h4 class="showcase-feature-title">A complete overview of past medication activity</h4>
+                <p class="showcase-feature-desc">
+                  Users can review past intakes, missed doses, and skipped meds. This history supports behavior tracking and health conversations.
+                </p>
+              </div>
+            </div>
+
+            <!-- MMP Block 5: 2 Screens Left, Text Right -->
+            <div class="showcase-split">
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mmp%2011.png" alt="Dooz AI home dose reminder with snooze action" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%2012.png" alt="Dooz AI snooze justification sheet" width="320" height="620" loading="lazy">
+              </div>
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Flexible alerts for real-life interruptions</h4>
+                <p class="showcase-feature-desc">
+                  When an alert rings, users can delay reminders by 5, 10, or 15 minutes. The snooze feature improves adherence without pressure.
+                </p>
+              </div>
+            </div>
+
+            <!-- MMP Block 6: Text Left, 2 Screens Right -->
+            <div class="showcase-split showcase-split-reverse">
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Organized medication view with smart filters</h4>
+                <p class="showcase-feature-desc">
+                  A streamlined interface to manage all medications, filter by status (scheduled or as needed), and edit or remove with ease.
+                </p>
+              </div>
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mmp%2013.png" alt="Dooz AI pending caregiver relation request" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%2014.png" alt="Dooz AI accepted caregiver confirmation" width="320" height="620" loading="lazy">
+              </div>
+            </div>
+
+            <!-- MMP Block 7: 2 Screens Left, Text Right -->
+            <div class="showcase-split">
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mmp%2015.png" alt="Dooz AI user profile completion prompt" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%2016.png" alt="Dooz AI health history and medical conditions" width="320" height="620" loading="lazy">
+              </div>
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Capturing daily well-being for better insights</h4>
+                <p class="showcase-feature-desc">
+                  Users can now snooze, view details, or confirm medication intake directly from the home screen, making daily use faster and more intuitive.
+                </p>
+              </div>
+            </div>
+
+            <!-- MMP Block 8: Text Left, 2 Screens Right -->
+            <div class="showcase-split showcase-split-reverse">
+              <div class="showcase-copy">
+                <h4 class="showcase-feature-title">Full control over alarms and schedules</h4>
+                <p class="showcase-feature-desc">
+                  Alarms are now fully editable, allowing users to adjust time, dosage, and frequency, all from a simple, centralized interface.
+                </p>
+              </div>
+              <div class="showcase-screens-pair">
+                <img src="../../assets/images/dooz%20case%20mmp%2017.png" alt="Dooz AI editable alarm details screen" width="320" height="620" loading="lazy">
+                <img src="../../assets/images/dooz%20case%20mmp%2018.png" alt="Dooz AI snooze confirmation toast notification" width="320" height="620" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         6. Results & Quantitative Impact
+         ====================================================================== -->
+    <section class="case-section" aria-labelledby="results-heading">
+      <div class="container case-container">
+        <h2 id="results-heading" class="case-section-title">RESULTS &amp; QUANTITATIVE IMPACT</h2>
+
+        <!-- 4-Column Quantitative Metrics Box -->
+        <div class="case-surface-box case-quant-box">
+          <div class="case-quant-grid">
+            <div class="quant-item">
+              <strong class="quant-number">90%</strong>
+              <span class="quant-title">Pilot Retention</span>
+              <p class="quant-desc">Achieved in the pilot group of elderly users and caregivers</p>
+            </div>
+            <div class="quant-item">
+              <strong class="quant-number">100+</strong>
+              <span class="quant-title">Total Users</span>
+              <p class="quant-desc">Active proto-users and pilot participants prior to MMP launch</p>
+            </div>
+            <div class="quant-item">
+              <strong class="quant-number">3 MONTHS</strong>
+              <span class="quant-title">MVP Delivery</span>
+              <p class="quant-desc">Functional MVP launched within timeline (Nov 2024 &ndash; Jan 2025)</p>
+            </div>
+            <div class="quant-item">
+              <strong class="quant-number">ON TIME</strong>
+              <span class="quant-title">MMP Delivery</span>
+              <p class="quant-desc">Delivered in May 2025, securing buy-in for AI and symptom tracking</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Qualitative Impact & Team Feedback Box -->
+        <div class="case-surface-box case-qual-box">
+          <div class="case-qual-header">
+            <h3 class="case-box-heading">QUALITATIVE IMPACT &amp; TEAM FEEDBACK</h3>
+            <span class="case-qual-tag">Side-by-side Evolution</span>
+          </div>
+
+          <div class="case-qual-grid">
+            <article class="qual-inner-card">
+              <h4 class="qual-card-label">FRIENDS, FAMILY &amp; FOOLS (FFF) TESTING</h4>
+              <p class="qual-card-text">
+                Validated usability hypotheses with seniors (70+) and caregivers rapidly without a formal recruitment budget, confirming that clear visual hierarchy and simple actions eliminated daily confusion.
+              </p>
+            </article>
+            <article class="qual-inner-card">
+              <h4 class="qual-card-label">LEAN SQUAD COLLABORATION</h4>
+              <p class="qual-card-text">
+                Collaborating closely in a 3-member team (1 Designer, 1&ndash;2 Developers) aligned strategy and accelerated iteration from MVP to MMP.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Retrospective / Learnings 2-Column Row -->
+        <div class="case-retro-grid">
+          <article class="case-surface-box retro-card">
+            <h3 class="case-box-heading">WHAT DIDN&rsquo;T WORK</h3>
+            <p class="retro-card-text">
+              Trying to prioritize advanced AI features at the very beginning with limited resources, zero user base, and no recruitment budget.
+            </p>
+          </article>
+
+          <article class="case-surface-box retro-card">
+            <h3 class="case-box-heading">LESSON LEARNED</h3>
+            <p class="retro-card-text">
+              Adopting the Friends, Family &amp; Fools strategy showed that in early-stage startups, speed of learning outweighs process perfection. Prioritizing &ldquo;essential utility&rdquo; (a reminder that actually works) over &ldquo;shiny&rdquo; AI features at the start was crucial to achieving the 90% retention rate later.
+            </p>
+          </article>
+        </div>
+
+        <!-- Next Case / Back to Cases Navigation Bar -->
+        <nav class="case-pagination" aria-label="Case study navigation">
+          <a href="../index.html" class="btn btn-case-nav btn-case-back">
+            <span class="material-icons" aria-hidden="true">arrow_back</span>
+            <span data-i18n="case.backToCases">Back to Cases</span>
+          </a>
+          <a
+            href="../mobly-next-data-collector/"
+            class="btn btn-case-nav btn-case-next"
+          >
+            <span data-i18n="case.nextMobly">Next Case: Mobly</span>
+            <span class="material-icons" aria-hidden="true">arrow_forward</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact" aria-labelledby="contact-heading">
+    <div class="container footer-container">
+      <!-- Upper Contact Block (.contact-hero) -->
+      <div class="contact-hero">
+        <h2 id="contact-heading" class="contact-title">
+          <span data-i18n="footer.contact">Contact</span><span class="highlight-dot">.</span>
+        </h2>
+
+        <div class="contact-actions">
+          <button
+            type="button"
+            id="copy-email-btn"
+            class="btn-contact-primary"
+            data-email="contatodefreitas@gmail.com"
+          >
+            <span class="material-icons copy-icon" aria-hidden="true">content_copy</span>
+            <span>contatodefreitas@gmail.com</span> <span class="copy-status" data-i18n="footer.copy">[Copy]</span>
+          </button>
+
+          <a
+            href="https://wa.me/5548996825761"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-contact-outline"
+          >
+            WhatsApp
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/luam-freitas/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-contact-outline"
+          >
+            Linkedin
+          </a>
+        </div>
+      </div>
+
+      <!-- Lower Footer Bar (.footer-bottom) -->
+      <div class="footer-bottom">
+        <a href="../../index.html" class="brand-logo footer-brand-logo" aria-label="Luam Freitas - Home">
+          <span class="brand-bar" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-name-top">Luam</span>
+            <span class="brand-name-bottom">Freitas</span>
+          </span>
+        </a>
+
+        <p class="footer-credits" data-i18n="footer.credits">
+          Designed and Developed by Luam Freitas built with Antigravity
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/i18n.js" defer></script>
+  <script src="../../js/main.js" defer></script>
+</body>
+</html>

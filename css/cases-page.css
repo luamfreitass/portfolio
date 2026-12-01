@@ -1,0 +1,325 @@
+/* ==========================================================================
+   Cases Directory Page (/cases/) — Mobile-First Styles
+   ========================================================================== */
+
+/* Section Container */
+.section-cases-directory {
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-section);
+}
+
+.cases-directory-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+/* 2. Breadcrumb Navigation */
+.breadcrumb-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.breadcrumb-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--space-lg);
+  height: var(--space-lg);
+  background-color: var(--color-brand-primary);
+  color: var(--color-text-primary);
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.breadcrumb-back-btn:hover,
+.breadcrumb-back-btn:focus-visible {
+  opacity: 0.9;
+  transform: translateX(-2px);
+}
+
+.breadcrumb-list {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  line-height: 1;
+}
+
+.breadcrumb-link {
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-regular);
+  transition: color 0.2s ease;
+}
+
+.breadcrumb-link:hover,
+.breadcrumb-link:focus-visible {
+  color: var(--color-text-primary);
+}
+
+.breadcrumb-sep {
+  color: var(--color-text-secondary);
+}
+
+.breadcrumb-current {
+  color: var(--color-brand-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Page Header */
+.cases-page-header {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-xs);
+}
+
+.cases-page-badge {
+  background-color: var(--color-surface-warm);
+  color: var(--color-brand-primary);
+}
+
+/* 3. Filter & Sort Toolbar */
+.cases-toolbar {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-md);
+  width: 100%;
+}
+
+/* Custom Sort Dropdown (Left) */
+.cases-sort-dropdown {
+  position: relative;
+  width: 100%;
+  z-index: 20;
+}
+
+.sort-dropdown-toggle {
+  width: 100%;
+  min-height: 40px;
+  padding: var(--space-sm) var(--space-md);
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  background-color: var(--color-bg-primary);
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family-base);
+  font-size: 12px;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  transition: border-color 0.2s ease;
+}
+
+.sort-dropdown-toggle:hover,
+.sort-dropdown-toggle:focus-visible,
+.sort-dropdown-toggle[aria-expanded="true"] {
+  border-color: var(--color-brand-primary);
+}
+
+.sort-chevron {
+  flex-shrink: 0;
+}
+
+.sort-dropdown-menu {
+  position: absolute;
+  top: calc(100% + var(--space-xs));
+  left: 0;
+  width: 100%;
+  background-color: var(--color-bg-primary);
+  border: 1px solid var(--color-brand-primary);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-mockup-float);
+}
+
+.sort-dropdown-menu[hidden] {
+  display: none;
+}
+
+.sort-option {
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font-family-base);
+  font-size: 12px;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.sort-option + .sort-option {
+  border-top: 1px solid var(--color-border-light);
+}
+
+.sort-option.is-selected,
+.sort-option[aria-selected="true"] {
+  background-color: var(--color-brand-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+.sort-option:hover:not(.is-selected),
+.sort-option:focus-visible:not(.is-selected) {
+  background-color: var(--color-surface-warm);
+}
+
+/* Category Filter Chips */
+.cases-filter-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  width: 100%;
+}
+
+.filter-chip {
+  min-height: 40px;
+  padding: var(--space-sm) var(--space-md);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  border: 1px solid var(--color-border-control);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family-base);
+  font-size: 12px;
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.filter-chip:hover,
+.filter-chip:focus-visible {
+  border-color: var(--color-brand-primary);
+}
+
+.filter-chip.is-active,
+.filter-chip[aria-pressed="true"] {
+  background-color: var(--color-brand-primary);
+  border-color: var(--color-brand-primary);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+/* 4. Cases Directory Grid (1 Col Mobile -> 2 Col Tablet -> 4 Col Desktop) */
+.cases-directory-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  width: 100%;
+}
+
+.directory-case-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  padding: 0;
+  margin: 0;
+  background-color: transparent;
+  border-radius: 0;
+  color: var(--color-text-primary);
+  transition: transform 0.25s ease;
+}
+
+.directory-case-card[hidden] {
+  display: none;
+}
+
+.directory-case-card:hover,
+.directory-case-card:focus-visible {
+  transform: translateY(-4px);
+}
+
+.directory-card-media {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  aspect-ratio: 1 / 1.04;
+  overflow: hidden;
+  background-color: var(--color-text-inverse);
+  border: 1px solid #E8E3D8;
+  border-radius: 0;
+  transition: border-color 0.25s ease;
+}
+
+.directory-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.directory-case-card:hover .directory-card-media img,
+.directory-case-card:focus-visible .directory-card-media img {
+  transform: scale(1.04);
+}
+
+.directory-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: 24px;
+  background-color: var(--color-surface-warm);
+  border-left: 1px solid #E8E3D8;
+  border-right: 1px solid #E8E3D8;
+  border-bottom: 1px solid #E8E3D8;
+  border-radius: 0;
+  flex: 1;
+  transition: border-color 0.25s ease;
+}
+
+.directory-case-card:hover .directory-card-media,
+.directory-case-card:focus-visible .directory-card-media,
+.directory-case-card:hover .directory-card-body,
+.directory-case-card:focus-visible .directory-card-body {
+  border-color: var(--color-brand-primary);
+}
+
+.directory-card-title {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-h5);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-h5);
+  color: var(--color-text-primary);
+}
+
+.directory-card-desc {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-body);
+  color: var(--color-text-secondary);
+}
+
+/* Tablet Viewport (768px - 1023px) */
+@media (min-width: 768px) {
+  .cases-toolbar {
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .cases-sort-dropdown {
+    width: 185px;
+    flex-shrink: 0;
+  }
+
+  .cases-filter-list {
+    width: auto;
+    flex: 1;
+  }
+
+  .cases-directory-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+  }
+}
+
+/* Desktop Viewport (1024px+): 4-Column Grid */
+@media (min-width: 1024px) {
+  .cases-directory-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-lg);
+  }
+}

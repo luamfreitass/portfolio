@@ -1,0 +1,6 @@
+- Strict Tech Stack: Semantic HTML5, pure CSS3, and modern Vanilla JavaScript (ES6+).
+- Strictly forbidden: npm packages, external frameworks (React, Vue), CSS preprocessors, or utility libraries (Tailwind, Bootstrap).
+- Always read and follow PROJECT_SPEC.md before styling or scaffolding any element.
+- Mobile-First layout: Base design on 360px–390px viewports; expand with @media (min-width: 768px) and (min-width: 1024px).
+- Zero horizontal overflow: Never use fixed pixel widths on parent containers. Always apply max-width, clamp(), and box-sizing: border-box.
+- Design Tokens: Strictly use native CSS custom properties defined in css/variables.css. No hardcoded colors or sizing in section sheets.
