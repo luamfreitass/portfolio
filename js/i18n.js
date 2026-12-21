@@ -1278,13 +1278,12 @@
         title: 'Sumé',
         tag: 'Web App',
         description: [
-          'O Sumé é um sistema modular de gestão pessoal criado para centralizar rotina diária (Kanban com ciclo automático), finanças pessoais e PJ (com importação determinística de extratos sem IA), gestão de ativos (veículos e imóvel) e prontuário de pets em uma única interface dark mode e mobile-first.',
-          'Projeto idealizado e conduzido de ponta a ponta \u2014 da descoberta de produto, regras de negócio e design system (Figma/Google Stitch) até a modelagem de banco com RLS, autenticação e desenvolvimento assistido por IA com Next.js, Supabase e deploy na Vercel.'
+          'O Sumé é um sistema modular de gestão pessoal criado para centralizar rotinas diárias, finanças pessoais e empresariais, manutenção de ativos e cuidados com pets em um único web app dark mode e mobile-first.',
+          'Construído de ponta a ponta como projeto solo \u2014 da descoberta de produto, regras de negócio e design system de UI/UX até a modelagem de banco de dados, autenticação e implementação full-stack assistida por IA usando Next.js, Supabase e Vercel.'
         ],
-        role: 'Product Design \u00b7 Arquitetura \u00b7 Desenvolvimento',
-        partnersLabel: 'Participação',
-        partners:
-          'Projeto solo \u2014 responsável por 100% da concepção, UX/UI, identidade visual, especificação técnica e implementação via Antigravity.',
+        role: 'Product Design \u00b7 Arquitetura \u00b7 Dev',
+        partnersLabel: 'Parceiros',
+        partners: 'Projeto Solo',
         image: 'assets/images/sume.jpg',
         imageAlt: 'Sumé — interface do sistema de gestão pessoal',
         websiteUrl: 'https://sume-bice.vercel.app/'
