@@ -212,17 +212,19 @@ const navLinks = document.querySelectorAll('.header-nav-wrapper a[href^="#"]');
       image: 'assets/images/NoName_Lab_modal.svg',
       websiteUrl: 'https://www.behance.net/luamfreitas'
     },
-    reactrom: {
-      title: 'Reactrom',
-      tag: 'Game',
+    sume: {
+      title: 'Sumé',
+      tag: 'Web App',
       description: [
-        'I design digital products for national and international startups (Twomatches, Studyflow, Sourcr), leading projects from concept to final handoff. My role includes:',
-        'MVP Development & Product Discovery: Conducted market and user research, competitive analysis, and usability testing to validate product ideas.'
+        'Sumé is a modular personal management system designed to centralize daily routines, personal and business finances, asset maintenance, and pet healthcare in one dark-mode, mobile-first web app.',
+        'Built end-to-end as a solo project\u2014from product discovery, business rules, and UI/UX design system to database modeling, authentication, and AI-assisted full-stack implementation using Next.js, Supabase, and Vercel.'
       ],
-      role: 'Design \u2022 Researcher',
-      partners: 'Augusto Silva \u2022 Thiago Neves',
-      image: 'assets/images/modal_reactrom_lab.png',
-      websiteUrl: 'https://www.behance.net/luamfreitas'
+      role: 'Product Design \u00b7 Architecture \u00b7 Dev',
+      partnersLabel: 'Partners',
+      partners: 'Solo Project',
+      image: 'assets/images/sume.jpg',
+      imageAlt: 'Sumé — personal management system interface',
+      websiteUrl: 'https://sume-bice.vercel.app/'
     },
     nutrina: {
       title: 'Nutrina',
@@ -257,6 +259,7 @@ const navLinks = document.querySelectorAll('.header-nav-wrapper a[href^="#"]');
   const modalTag = document.getElementById('lab-modal-tag');
   const modalDescription = document.getElementById('lab-modal-description');
   const modalRole = document.getElementById('lab-modal-role');
+  const modalPartnersLabel = document.getElementById('lab-modal-partners-label');
   const modalPartners = document.getElementById('lab-modal-partners');
   const modalImage = document.getElementById('lab-modal-image');
   const modalCta = document.getElementById('lab-modal-cta');
@@ -279,6 +282,13 @@ const navLinks = document.querySelectorAll('.header-nav-wrapper a[href^="#"]');
       if (modalTitle) modalTitle.textContent = project.title;
       if (modalTag) modalTag.textContent = project.tag;
       if (modalRole) modalRole.textContent = project.role;
+      if (modalPartnersLabel) {
+        const defaultPartnersLabel =
+          window.PortfolioI18n && typeof window.PortfolioI18n.t === 'function'
+            ? window.PortfolioI18n.t('lab.partners')
+            : 'Partners';
+        modalPartnersLabel.textContent = project.partnersLabel || defaultPartnersLabel;
+      }
       if (modalPartners) modalPartners.textContent = project.partners;
 
       if (modalDescription) {
@@ -292,7 +302,7 @@ const navLinks = document.querySelectorAll('.header-nav-wrapper a[href^="#"]');
 
       if (modalImage) {
         modalImage.src = project.image;
-        modalImage.alt = `${project.title} preview`;
+        modalImage.alt = project.imageAlt || `${project.title} preview`;
       }
 
       if (modalCta) {

@@ -169,12 +169,16 @@
       'lab.tagMusic': 'Music',
       'lab.tagGame': 'Game',
       'lab.tagNutrition': 'Nutricion',
+      'lab.tagWebApp': 'Web App',
       'lab.roleDesignDev': 'Design / Development',
       'lab.roleDesignDevPipe': 'Design | Development',
-      'lab.roleUxResearch': 'UX Research',
-      'lab.roleBizConsultant': 'Business Consultant',
+      'lab.roleProductDesign': 'Product Design',
+      'lab.roleArchDev': 'Architecture \u00b7 Dev',
       'lab.typePersonal': 'Personal',
       'lab.typePartnership': 'Partnership',
+      'lab.typeSolo': 'Solo Project',
+      'lab.cardAltSume': 'Sumé — personal management system cover',
+      'lab.cardAriaSume': 'Open details for Sumé - Web App project',
       'lab.myRole': 'My role',
       'lab.partners': 'Partners',
       'lab.goToWebsite': 'Go to website',
@@ -345,12 +349,16 @@
       'lab.tagMusic': 'Música',
       'lab.tagGame': 'Jogo',
       'lab.tagNutrition': 'Nutrição',
+      'lab.tagWebApp': 'Web App',
       'lab.roleDesignDev': 'Design / Desenvolvimento',
       'lab.roleDesignDevPipe': 'Design | Desenvolvimento',
-      'lab.roleUxResearch': 'UX Research',
-      'lab.roleBizConsultant': 'Consultor de Negócios',
+      'lab.roleProductDesign': 'Product Design',
+      'lab.roleArchDev': 'Arquitetura \u00b7 Dev',
       'lab.typePersonal': 'Pessoal',
       'lab.typePartnership': 'Parceria',
+      'lab.typeSolo': 'Projeto Solo',
+      'lab.cardAltSume': 'Sumé — capa do sistema de gestão pessoal',
+      'lab.cardAriaSume': 'Abrir detalhes do projeto Sumé - Web App',
       'lab.myRole': 'Meu papel',
       'lab.partners': 'Parceiros',
       'lab.goToWebsite': 'Acessar site',
@@ -1214,17 +1222,19 @@
         image: 'assets/images/NoName_Lab_modal.svg',
         websiteUrl: 'https://www.behance.net/luamfreitas'
       },
-      reactrom: {
-        title: 'Reactrom',
-        tag: 'Game',
+      sume: {
+        title: 'Sumé',
+        tag: 'Web App',
         description: [
-          'I design digital products for national and international startups (Twomatches, Studyflow, Sourcr), leading projects from concept to final handoff. My role includes:',
-          'MVP Development & Product Discovery: Conducted market and user research, competitive analysis, and usability testing to validate product ideas.'
+          'Sumé is a modular personal management system designed to centralize daily routines, personal and business finances, asset maintenance, and pet healthcare in one dark-mode, mobile-first web app.',
+          'Built end-to-end as a solo project\u2014from product discovery, business rules, and UI/UX design system to database modeling, authentication, and AI-assisted full-stack implementation using Next.js, Supabase, and Vercel.'
         ],
-        role: 'Design \u2022 Researcher',
-        partners: 'Augusto Silva \u2022 Thiago Neves',
-        image: 'assets/images/modal_reactrom_lab.png',
-        websiteUrl: 'https://www.behance.net/luamfreitas'
+        role: 'Product Design \u00b7 Architecture \u00b7 Dev',
+        partnersLabel: 'Partners',
+        partners: 'Solo Project',
+        image: 'assets/images/sume.jpg',
+        imageAlt: 'Sumé — personal management system interface',
+        websiteUrl: 'https://sume-bice.vercel.app/'
       },
       nutrina: {
         title: 'Nutrina',
@@ -1264,17 +1274,20 @@
         image: 'assets/images/NoName_Lab_modal.svg',
         websiteUrl: 'https://www.behance.net/luamfreitas'
       },
-      reactrom: {
-        title: 'Reactrom',
-        tag: 'Jogo',
+      sume: {
+        title: 'Sumé',
+        tag: 'Web App',
         description: [
-          'Jogo estratégico de lógica e reação desenvolvido em parceria, combinando mecânicas de grade hexagonal com desafios progressivos de programação visual.',
-          'Atuei em UX Research e consultoria de negócios, conduzindo testes de jogabilidade, balanceamento de interface e validação de conceito.'
+          'O Sumé é um sistema modular de gestão pessoal criado para centralizar rotina diária (Kanban com ciclo automático), finanças pessoais e PJ (com importação determinística de extratos sem IA), gestão de ativos (veículos e imóvel) e prontuário de pets em uma única interface dark mode e mobile-first.',
+          'Projeto idealizado e conduzido de ponta a ponta \u2014 da descoberta de produto, regras de negócio e design system (Figma/Google Stitch) até a modelagem de banco com RLS, autenticação e desenvolvimento assistido por IA com Next.js, Supabase e deploy na Vercel.'
         ],
-        role: 'Design \u2022 Pesquisador',
-        partners: 'Augusto Silva \u2022 Thiago Neves',
-        image: 'assets/images/modal_reactrom_lab.png',
-        websiteUrl: 'https://www.behance.net/luamfreitas'
+        role: 'Product Design \u00b7 Arquitetura \u00b7 Desenvolvimento',
+        partnersLabel: 'Participação',
+        partners:
+          'Projeto solo \u2014 responsável por 100% da concepção, UX/UI, identidade visual, especificação técnica e implementação via Antigravity.',
+        image: 'assets/images/sume.jpg',
+        imageAlt: 'Sumé — interface do sistema de gestão pessoal',
+        websiteUrl: 'https://sume-bice.vercel.app/'
       },
       nutrina: {
         title: 'Nutrina',
@@ -1460,6 +1473,21 @@
         el.innerHTML = el.dataset.i18nEn;
       } else if (key && Object.prototype.hasOwnProperty.call(dictionary, key)) {
         el.innerHTML = dictionary[key];
+      }
+    });
+
+    // 3b. Translate localized attributes ([data-i18n-alt], [data-i18n-aria-label])
+    document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-alt');
+      if (key && Object.prototype.hasOwnProperty.call(dictionary, key)) {
+        el.setAttribute('alt', dictionary[key]);
+      }
+    });
+
+    document.querySelectorAll('[data-i18n-aria-label]').forEach((el) => {
+      const key = el.getAttribute('data-i18n-aria-label');
+      if (key && Object.prototype.hasOwnProperty.call(dictionary, key)) {
+        el.setAttribute('aria-label', dictionary[key]);
       }
     });
 
